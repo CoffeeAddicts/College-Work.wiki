@@ -1,6 +1,6 @@
 **What went well**
 
-My code compiles and run well. There is plenty of error checking and the code itself appears robust. The Song Class and SongList Class allow for really easy manipulation of the songs inside the song list. Also the ID feature of the code works well and allows for easy use of the program for the user.
+My code compiles and runs well. There is plenty of error checking and the code itself appears robust. The Song Class and SongList Class allow for really easy manipulation of the songs inside the song list. Also the ID feature of the code works well and allows for easy use of the program for the user.
 
 **What didn't go well**
 
