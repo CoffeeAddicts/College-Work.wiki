@@ -1,0 +1,4 @@
+Initially I misunderstood the assignment and had created a Song List program that saves data to a file. This worked well however I had used the incorrect classes and I hadn't created the correct objects. However once I realised that the structure is incorrect I had fixed this issue. 
+
+Initially my only goal was to be able to create a list and add to it. Once I had got this working I started development on the deleting feature. This caused an issue as I didn't have an id that the user could see. Therefore I created an ID system where every new song has a new ID and shows this ID to the user every time the list is printed. Once the remove feature was added. I realised that you can add many songs under the same details, so I created a function which checks that the song has not already been added. If it has been added then the user is notified and the code would continue as normal, however if it wasn't present the song would simply be added to the list.
+
