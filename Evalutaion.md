@@ -1,8 +1,9 @@
 **What I would do in the future**
-1.Save to file -
+
+1. Save to file -
 In the future I would add a feature to allow a user to save their song list to a file. This would mean that the data would be present in the program from the previous session. This would allow for the program to be more user friendly.
 
-2.Play a song
+2. Play a song
 I would add a feature to actually play the songs added to the list. When adding a song the user would also have to provide a link to a folder where an mp3 file would be stored and actually played to the user. This would also have to increase the play count of the song by one.
 
 3. Add a table
