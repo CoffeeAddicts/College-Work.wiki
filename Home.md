@@ -1,6 +1,6 @@
-**Bart Wojda**
+# **Bart Wojda**
 
-**Project 1 (Song List Console App)**
+# **Project 1 (Song List Console App)**
 
 ## Explanation
 
