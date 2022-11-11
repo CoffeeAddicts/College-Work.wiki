@@ -1,6 +1,6 @@
 **What I would do in the future**
 
-** 1. Save to file - **
+**1. Save to file - **
 In the future I would add a feature to allow a user to save their song list to a file. This would mean that the data would be present in the program from the previous session. This would allow for the program to be more user friendly.
 
 **2. Play a song - **
