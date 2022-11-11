@@ -10,6 +10,8 @@ The program creates a list of songs and allows a user to easily manipulate the c
 
 [Features](https://github.com/CoffeeAddicts/College-Work/wiki/Features)
 
+[Design](https://github.com/CoffeeAddicts/College-Work/wiki/Design)
+
 [Commits](https://github.com/CoffeeAddicts/College-Work/wiki/Commits)
 
 [Evaluation](https://github.com/CoffeeAddicts/College-Work/wiki/Evalutaion)
