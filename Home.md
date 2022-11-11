@@ -2,7 +2,7 @@
 
 **Project 1 (Song List Console App)**
 
-##Explanation
+## Explanation
 
 The program creates a list of songs and allows a user to easily manipulate the contents of the list. This will be coded in Java and displayed to the user using a Console.
 
