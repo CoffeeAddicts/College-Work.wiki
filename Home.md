@@ -16,9 +16,9 @@ The program creates a list of songs and allows a user to easily manipulate the c
 
 [Commits](https://github.com/CoffeeAddicts/College-Work/wiki/Commits)
 
-[Evaluation](https://github.com/CoffeeAddicts/College-Work/wiki/Evalutaion)
-
 [Testing](https://github.com/CoffeeAddicts/College-Work/wiki/Testing)
 
 [Variables](https://github.com/CoffeeAddicts/College-Work/wiki/Variables)
+
+[Evaluation](https://github.com/CoffeeAddicts/College-Work/wiki/Evalutaion)
 
